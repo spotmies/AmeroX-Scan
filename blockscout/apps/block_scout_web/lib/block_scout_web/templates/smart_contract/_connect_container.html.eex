@@ -3,7 +3,7 @@
       <%= render BlockScoutWeb.IconsView, "_inactive_icon.html" %>
     </span>
      <h2 style="margin-top: -2px;">Disconnected</h2>
-    <%# RainbowKit mounts here; the hidden button keeps the existing click-binding in functions.js harmless %>
+    <%!-- RainbowKit mounts here; the hidden button keeps the existing click-binding in functions.js harmless --%>
     <div id="rainbowkit-root" class="ml-4"></div>
     <button connect-wallet class="button btn-line ml-4" style="display:none;">Connect wallet</button>
 </div>
