@@ -1,6 +1,10 @@
 <nav class="glass-header fixed w-full top-0 z-50 px-4 py-3 flex items-center justify-between">
     <a href="/" class="flex items-center gap-3 group">
         <img src="https://amerox.io/assets/AmeroX.png" class="w-[220px] h-10 group-hover:scale-105 transition-transform object-cover" alt="Amero X Logo">
+        <% chain_config = Application.get_env(:block_scout_web, BlockScoutWeb.Chain) %>
+        <%= if chain_config[:enable_testnet_label] do %>
+            <span class="text-xs font-semibold uppercase tracking-wider text-amero-gold bg-amero-gold/10 border border-amero-gold/40 px-2 py-0.5 rounded"><%= chain_config[:testnet_label_text] %></span>
+        <% end %>
     </a>
     
     <div class="hidden lg:flex gap-6 items-center text-sm font-medium text-gray-300">
